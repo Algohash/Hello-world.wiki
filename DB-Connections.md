@@ -37,6 +37,7 @@ If you want to have it read as a data frame
 #Vertica Connection from Python
 Install Vertica Python using pip
 > pip install vertica-python
+
 ## Make connection
 > import vertica_python as vpy
 
