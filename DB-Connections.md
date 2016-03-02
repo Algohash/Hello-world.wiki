@@ -40,12 +40,7 @@ Install Vertica Python using pip
 ## Make connection
 > import vertica_python as vpy
 
-> conn_info = {'host':'server', 
-               'port':5433, 
-               'user':'uid', 
-               'password':'pwd', 
-               'database':'Analytics', 
-               'read_timeout':600}
+> conn_info = {'host':'server', 'port':5433, 'user':'uid', 'password':'pwd', 'database':'Analytics', 'read_timeout':600}
 
 > vconnection = vpy.connect(**conn_info)
 
