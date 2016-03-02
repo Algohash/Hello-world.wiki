@@ -34,3 +34,14 @@ Once this is done, you can make the connection and query the DB.
 If you want to have it read as a data frame
 > data_df = pd.read_sql(sql, oConn)
 
+#Vertica Connection from Python
+Install Vertica Python using pip
+> pip install vertica-python
+## Make connection
+> import vertica_python as vpy
+
+> conn_info = {'host':'server', 'port':5433, 'user':'uid', 'password':'pwd', 'database':'Analytics', 'read_timeout':600}
+
+> vconnection = vpy.connect(**conn_info)
+
+> vconnection.close()
