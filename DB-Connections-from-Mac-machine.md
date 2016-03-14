@@ -79,7 +79,7 @@ In case during the JDBC call to the driver, if you get an error
 then in the command line(not in R) execute
 `R CMD javareconf`
 
-Then in R, execute 
+Then in R, execute   
 `install.packages("rJava")`  
-`install.packages("RJDBC")`
+`install.packages("RJDBC")`  
 and follow the above mentioned steps. It should work.
