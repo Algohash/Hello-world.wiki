@@ -9,7 +9,7 @@ If there is an error
 >     1 error generated.
 >     error: command 'clang' failed with exit status 1
 
-You might have to download Instant Client SDK package from Oracle (http://www.oracle.com/technetwork/topics/intel-macsoft-096467.html) and copy the sdk directory into $ORACLE_HOME
+You might have to download Instant Client SDK package from Oracle [Oracle Client](http://www.oracle.com/technetwork/topics/intel-macsoft-096467.html) and copy the sdk directory into $ORACLE_HOME
 
 Also make sure
 > export ORACLE_HOME = /oracle/directory
@@ -46,3 +46,12 @@ Install Vertica Python using pip
 > vconnection = vpy.connect(**conn_info)
 
 > vconnection.close()
+
+# Oracle Connection from R
+## RJDBC connection from R in MAC
+install.packages("RJDBC")
+intall.packages("rJava")
+library(RJDBC)
+library(rJava)
+
+Download RJDBC driver from Oracle [Oracle JDBC](http://www.oracle.com/technetwork/database/enterprise-edition/jdbc-112010-090769.html)
