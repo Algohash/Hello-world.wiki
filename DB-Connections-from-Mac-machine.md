@@ -55,8 +55,11 @@ There are three ways to connect to Oracle from R
 
 ## RJDBC connection
 `install.packages("RJDBC")`
+
 `intall.packages("rJava")`
+
 `library(RJDBC)`
+
 `library(rJava)`
 
 Download RJDBC driver from Oracle [Oracle JDBC](http://www.oracle.com/technetwork/database/enterprise-edition/jdbc-112010-090769.html). Place it any directory which you can access from R
