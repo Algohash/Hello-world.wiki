@@ -67,9 +67,10 @@ Example
 `data = dbGetQuery(ifa, "select * from x")`
 
 ### Possible errors
-In case during the JDBC call to the driver, if you get an error
-`Error in .jfindClass(as.character(driverClass)1) : class not found`
-then in the command line(not in R) execute
+In case during the JDBC call to the driver, if you get an error  
+_`Error in .jfindClass(as.character(driverClass)1) : class not found`  _
+then in the command line(not in R) execute  
+
 `R CMD javareconf`
 
 Then in R, execute   
