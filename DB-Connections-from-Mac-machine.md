@@ -72,3 +72,14 @@ Then you can use the connection 'ifa' to query
 
 Example
 `data = dbGetQuery(ifa, "select * from x")`
+
+### Possible errors
+In case during the JDBC call to the driver, if you get an error
+`Error in .jfindClass(as.character(driverClass)1) : class not found`
+then in the command line(not in R) execute
+`R CMD javareconf`
+
+Then in R, execute 
+`install.packages("rJava")`  
+`install.packages("RJDBC")`
+and follow the above mentioned steps. It should work.
