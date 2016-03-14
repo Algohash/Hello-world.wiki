@@ -49,9 +49,9 @@ Install Vertica Python using pip
 
 # Oracle Connection from R
 There are three ways to connect to Oracle from R
-1. RJDBC
-1. RODBC
-1. ROracle
+* RJDBC
+* RODBC
+* ROracle
 ## RJDBC connection from R in MAC
 install.packages("RJDBC")
 intall.packages("rJava")
