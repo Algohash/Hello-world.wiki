@@ -7,17 +7,20 @@ If you do not have homebrew install, install it first
 Then install python  
 `$ homebrew python`  
 
-This will install a new copy of python. Usually this install should automatically change your python home to newly installed python. Check it by 
-`$ which python` 
-that should return
+This will install a new copy of python. Usually this install should automatically change your python home to newly installed python. Check it by   
+`$ which python`   
+that should return  
 `/usr/local/bin/python`  
 
 ###Installing numpy, scipy, pandas, ipython
-For me homebrew packages took too long to install these packages, hence I used `pip`. If you do not have `pip` install it.
+For me, homebrew packages took too long to install these packages, hence I used `pip`. If you do not have `pip`, install it.  
+
 `$ sudo easy_install pip`  
 
 `$ pip install numpy`  
 `$ pip install scipy`  
 `$ pip install pandas`  
-`$ pip install matplotlib`
+`$ pip install matplotlib`  
 `$ pip install jupyter`    
+
+Enjoy Python and data frames!!
