@@ -1,13 +1,12 @@
 I'm using a Mac. The python that comes with the Mac is of little/no use if you want to install additional packages like numpy, scipy, pandas, ipython. I always had trouble installing these packages. Hence I go with `homebrew` python.
 
-In the terminal
-If you do not have homebrew install, install it first  
+If you do not have homebrew installed, install it first  
 `$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`  
 
 Then install python  
 `$ homebrew python`  
 
-This will install a new copy of python. Usually this install should automatically change your python home to newly installed python. Check it by   
+This will install a new copy of python. Usually this install should automatically change your python home to the newly installed python. Check it by   
 `$ which python`   
 that should return  
 `/usr/local/bin/python`  
