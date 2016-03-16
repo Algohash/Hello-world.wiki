@@ -1,0 +1,1 @@
+I'm using a Mac. The python that comes with the Mac is of little/no use if you want to install additional packages like numpy, scipy, pandas, ipython. I always had trouble installing these packages.
