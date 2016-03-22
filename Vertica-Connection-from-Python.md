@@ -10,6 +10,9 @@ Install Vertica Python using pip
 > sql="select * from table"  
 > vcur.execute(sql)  
 
+To the fetch the data and display it
+> vcur.fetchall()  
+
 If you want to have it read as a data frame, you may want to install pandas package. Please see [How to install pandas](https://github.com/Algohash/Hello-world/wiki/Installing-Python-package---numpy,-scipy,-pandas,-ipython)
 > import pandas as pd  
 > data_df = pd.read_sql(sql, vconnection)  
