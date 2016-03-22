@@ -28,6 +28,8 @@ If you want to have it read as a data frame
 > data_df = pd.read_sql(sql, oConn)
 
 #Vertica Connection from Python
+
+##Vertica driver  
 Install Vertica Python using pip
 > pip install vertica-python
 
@@ -40,6 +42,22 @@ Install Vertica Python using pip
 
 > vconnection.close()
 
+##PYODBC connection
+Using a general `pyodbc` driver, you can connect to Vertica. First install unixODBC for mac and then `pyodbc`  
+`brew install unixODBC`  
+`pip install pyodbc`  
+
+Then download vertica client driver from [Vertica Driver](https://my.vertica.com/download/vertica/client-drivers/). Choose the driver version that suits your Vertica. Most of the times the older driver would work with the latest Vertica. 
+In the terminal, type in the following commands  
+`mkdir -p ~/Library/ODBC/vertica`  
+`cd ~/Library/ODBC/vertica`  
+
+Unpack the client driver into this directory. 
+`tar -xzf ~/Downloads/vertica-odbc-7.0.1-0.64.mac.tar`  
+
+In case if this unpacking creates `opt` and then another `vertica` directory, you may want to skip those tow lever of directory by using the below command when tarring
+``tar -xzf ~/Downloads/vertica-odbc-7.0.1-0.64.mac.tar --strip=2`  
+  
 # Oracle Connection from R
 There are three ways to connect to Oracle from R
 * RJDBC
