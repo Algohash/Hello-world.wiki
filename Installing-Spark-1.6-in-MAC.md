@@ -22,13 +22,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 Next step is to install spark. 
-### Download [Spark](http://spark.apache.org/downloads.html) from the link. 
+### Download and Install [Spark](http://spark.apache.org/downloads.html). 
 Download which ever version you are interested in. 
 Its a tar.gz file which need to be unzipped.
 
 `
-tar -xzvf spart-x.x.tar.gz
+tar -xzvf spark-x.x.tar.gz
 `
+
 Once extracted it will create a directory named as the tar.gz file but without the extention. 
 
 ```
