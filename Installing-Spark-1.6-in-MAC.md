@@ -6,7 +6,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode
 ```
 
-### Install [Anaconda](https://www.continuum.io/downloads). 
+### Install [Anaconda](https://www.continuum.io/downloads) (optional). 
 Anaconda is a python package manager. It is a package bundle that maintains all the necessary packages in one place. It is easy to update and change packages within Anaconda.
 Set the environment variables pointing to the Anaconda python rather than the MAC default python.
 ```
