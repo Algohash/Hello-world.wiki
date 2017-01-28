@@ -20,3 +20,48 @@ Once this is done typing `python` in terminal should return something like this
 [GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
 Type "help", "copyright", "credits" or "license" for more information.
 ```
+
+Next step is to install spark. 
+### Download [Spark](http://spark.apache.org/downloads.html) from the link. 
+Download which ever version you are interested in. 
+Its a tar.gz file which need to be unzipped.
+
+`
+tar -xzvf spart-x.x.tar.gz
+`
+Once extracted it will create a directory named as the tar.gz file but without the extention. 
+
+```
+cd spark-x.x
+./bin/spark-shell
+```
+It should kick off spark, if it is installed correctly
+```
+g4j:WARN No appenders could be found for logger (org.apache.hadoop.metrics2.lib.MutableMetricsFactory).
+log4j:WARN Please initialize the log4j system properly.
+log4j:WARN See http://logging.apache.org/log4j/1.2/faq.html#noconfig for more info.
+Using Spark's repl log4j profile: org/apache/spark/log4j-defaults-repl.properties
+To adjust logging level use sc.setLogLevel("INFO")
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 1.6.3
+      /_/
+
+Using Scala version 2.10.5 (Java HotSpot(TM) 64-Bit Server VM, Java 1.8.0_121)
+Type in expressions to have them evaluated.
+Type :help for more information.
+Spark context available as sc.
+17/01/28 00:12:32 WARN Connection: BoneCP specified but not present in CLASSPATH (or one of dependencies)
+17/01/28 00:12:32 WARN Connection: BoneCP specified but not present in CLASSPATH (or one of dependencies)
+17/01/28 00:12:33 WARN ObjectStore: Version information not found in metastore. hive.metastore.schema.verification is not enabled so recording the schema version 1.2.0
+17/01/28 00:12:34 WARN ObjectStore: Failed to get database default, returning NoSuchObjectException
+17/01/28 00:12:34 WARN Connection: BoneCP specified but not present in CLASSPATH (or one of dependencies)
+17/01/28 00:12:34 WARN Connection: BoneCP specified but not present in CLASSPATH (or one of dependencies)
+17/01/28 00:12:36 WARN ObjectStore: Version information not found in metastore. hive.metastore.schema.verification is not enabled so recording the schema version 1.2.0
+17/01/28 00:12:36 WARN ObjectStore: Failed to get database default, returning NoSuchObjectException
+SQL context available as sqlContext.
+
+scala> 
+```
