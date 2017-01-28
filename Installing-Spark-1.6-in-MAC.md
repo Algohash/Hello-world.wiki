@@ -10,7 +10,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode
 Anaconda is a python package manager. It is a package bundle that maintains all the necessary packages in one place. It is easy to update and change packages within Anaconda.
 Set the environment variables pointing to the Anaconda python rather than the MAC default python.
 ```
-export ANACONDA_ROOT=/Users/harisankarnamasivayam/Systems/anaconda 
+export ANACONDA_ROOT=/Users/xxx/anaconda 
 export PATH="$ANACONDA_ROOT/bin:$PATH"
 ```
 Once this is done typing `python` in terminal should return something like this
@@ -65,3 +65,17 @@ SQL context available as sqlContext.
 
 scala> 
 ```
+### Setting up env variables
+Setting up the environment variables for the spark would enable calling `spark shell` or `pyspark` from anywhere. 
+Your `.bash_profile` should read something like this
+```
+export SPARK_HOME=/Users/xxxxx/spark-x.x/
+export PATH="$SPARK_HOME/bin:$PATH"
+export PYTHONPATH="$SPARK_HOME/python:$PYTHONPATH"
+
+export PYSPARK_DRIVER_PYTHON=$ANACONDA_ROOT/bin/ipython
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
+```
+
+We now have setup spark and pyspark, where the python being pointed to is from Anaconda. You can change the python version in anaconda and the spark invokes it automatically.
